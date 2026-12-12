@@ -1,7 +1,7 @@
 {
- "key": "87dd384a",
+ "key": "37ffbc90",
  "stars": 3,
- "contributions": 715,
+ "contributions": 720,
  "repos": 16,
  "followers": 6,
  "languages": [
@@ -138,13 +138,17 @@
    {
     "c": 34,
     "day": 11,
-    "today": true
+    "today": false
    },
-   null
+   {
+    "c": 5,
+    "day": 12,
+    "today": true
+   }
   ]
  ],
  "streak": {
-  "current": 5,
+  "current": 6,
   "longest": 14
  },
  "pins": [
