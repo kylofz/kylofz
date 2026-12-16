@@ -1,5 +1,5 @@
 {
- "key": "c8d20ddc",
+ "key": "6e66eb88",
  "stars": 3,
  "contributions": 719,
  "repos": 16,
@@ -10,20 +10,20 @@
    836444
   ],
   [
+   "JavaScript",
+   640126
+  ],
+  [
    "HTML",
-   638522
+   639322
   ],
   [
    "Kotlin",
    473496
   ],
   [
-   "JavaScript",
-   461813
-  ],
-  [
    "CSS",
-   118545
+   127163
   ],
   [
    "TypeScript",
@@ -191,7 +191,7 @@
    "name": "MyPortfolio",
    "url": "https://github.com/kylofz/MyPortfolio",
    "text": "Personal Portfolio showcasing my skills and achievements",
-   "fork": true,
+   "fork": false,
    "stars": 0,
    "language": "JavaScript",
    "topics": []
